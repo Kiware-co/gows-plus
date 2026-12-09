@@ -135,6 +135,8 @@ func main() {
 	)
 	PatchDeviceProps(gows.GetDeviceProps())
 
+	SetupWAVersion(log)
+
 	statusCfg := getStatusConfig()
 	log.Infof("Status broadcast participants batch size: %d", statusCfg.ParticipantsBatchSize)
 	gows.SetStatusParticipantsBatchSize(statusCfg.ParticipantsBatchSize)
